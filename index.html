@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مريم وكاميليا</title>
+<meta name="theme-color" content="#ff7eb6">
+<meta name="description" content="ألعاب مريم وكاميليا — حيوانات وحساب وكروت، تشتغل من غير نت">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="مريم وكاميليا">
+<style>
+:root{--ink:#3b2740}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,"Segoe UI",Tahoma,"Noto Naskh Arabic",sans-serif;color:var(--ink);
+background:linear-gradient(160deg,#fff0f6,#fff6e6 55%,#eaf3ff);min-height:100dvh;text-align:center;overflow-x:hidden}
+.wrap{max-width:480px;margin:0 auto;padding:16px 14px;min-height:100dvh;display:flex;flex-direction:column;justify-content:center}
+.faces{display:flex;justify-content:center;gap:-10px;margin-bottom:6px}
+.faces img{width:74px;height:74px;border-radius:50%;object-fit:cover;border:4px solid #fff;
+box-shadow:0 8px 18px rgba(59,39,64,.18)}
+.faces img+img{margin-inline-start:-14px}
+h1{margin:0;font-size:1.7rem;letter-spacing:.5px}
+.sub{margin:3px 0 14px;opacity:.72;font-size:.95rem;font-weight:700}
+a.card{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;border-radius:22px;
+padding:10px 12px;margin-bottom:10px;box-shadow:0 9px 20px rgba(59,39,64,.17)}
+.camellia{background:linear-gradient(150deg,#ffa63d,#e0631f)}
+.maryam{background:linear-gradient(150deg,#5a92f0,#2a4fa0)}
+.cards{background:linear-gradient(150deg,#f06aa8,#a12a63)}
+.art{flex:0 0 58px;width:58px;height:58px;border-radius:16px;background:rgba(255,255,255,.22);
+display:grid;place-items:center;font-size:1.35rem;font-weight:800;overflow:hidden}
+img.art{object-fit:cover;object-position:center;border:3px solid rgba(255,255,255,.55);background:#fff}
+.txt{flex:1;text-align:start;min-width:0}
+.txt b{display:block;font-size:1.22rem;line-height:1.3}
+.txt span{display:block;font-size:.86rem;opacity:.92;line-height:1.35}
+button#install{width:100%;border:0;border-radius:16px;padding:13px;font:inherit;font-weight:800;
+font-size:1.05rem;background:#3b2740;color:#fff;margin-top:2px}
+button#install[hidden]{display:none}
+.net{margin-top:10px;font-weight:700;color:#1b7f57;min-height:1.2em;opacity:0}
+.net.on{opacity:1}
+#game{position:fixed;inset:0;width:100%;height:100%;border:0;background:#fff;display:none;z-index:10}
+body.playing #game{display:block}
+body.playing .wrap{display:none}
+#load{position:fixed;inset:0;display:grid;place-items:center;z-index:11;background:#fff6ef;
+font-size:1.15rem;font-weight:800;color:#3b2740}
+#load[hidden]{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="faces">
+    <img src="maryam-card.jpg" alt="مريم">
+    <img src="camellia-card.jpg" alt="كاميليا">
+  </div>
+  <h1>مريم وكاميليا</h1>
+  <p class="sub">اختاري لعبتك يا شاطرة</p>
+  <a class="card camellia" href="#camellia" data-g="camellia.html">
+    <img class="art" src="camellia-card.jpg" alt="">
+    <span class="txt"><b>لعبة كاميليا</b><span>الحيوانات وأصواتها — مين ده؟</span></span>
+  </a>
+  <a class="card maryam" href="#maryam" data-g="maryam.html">
+    <img class="art" src="maryam-card.jpg" alt="">
+    <span class="txt"><b>لعبة مريم</b><span>حساب ومسائل — ضرب وقسمة وكسور</span></span>
+  </a>
+  <a class="card cards" href="#cards" data-g="cards.html">
+    <span class="art">🃏</span>
+    <span class="txt"><b>لعبة الكروت</b><span>كروت وعدّ وأصوات</span></span>
+  </a>
+  <button id="install" hidden>تثبيت التطبيق</button>
+  <p id="net" class="net"></p>
+</div>
+<div id="load" hidden>بتحمّل اللعبة…</div>
+<iframe id="game" title="لعبة"></iframe>
+<script src="app.js"></script>
+</body>
+</html>
