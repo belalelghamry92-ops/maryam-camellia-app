@@ -1,4 +1,4 @@
-const CACHE='maryam-camellia-v1';
+const CACHE='maryam-camellia-v2';
 const SHELL=['./','index.html','app.js','camellia.html','maryam.html','cards.html',
   'maryam-card.jpg','camellia-card.jpg',
   'manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable-512.png','apple-touch-icon.png'];
